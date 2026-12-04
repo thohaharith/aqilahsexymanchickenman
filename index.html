@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Sweetie 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <div class="music-card">
+    <div class="record" id="record">
+        <div class="record-center">💜</div>
+    </div>
+
+    <div class="music-details">
+        <h3>ultra corny music</h3>
+        <p>play it to keep u entertained while browsing♡</p>
+
+        <button id="musicButton" class="music-button" onclick="toggleMusic()">
+            ▶ play music
+        </button>
+    </div>
+</div>
+<audio id="backgroundMusic" loop>
+    <source src="music/music1.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- Opening screen -->
+
+    <section id="welcome" class="screen welcome">
+        <div class="welcome-card">
+
+            <div class="sparkles">✧ ˚ · . ✧</div>
+
+            <p class="small-heading">
+                a lil surprise made with love
+            </p>
+
+            <img src="images/hyd1.avif"
+                class="welcome-character"
+                alt="hyd1">
+
+            <h1>💜for aqilah💜</h1>
+
+            <p>
+                the so called "project" i was workin on...
+            </p>
+
+            <button class="main-button" onclick="openSurprise()">
+                open your little surprise♡
+            </button>
+
+            <p class="decoration">🌷 ♡ ✧ 🌸 ✧ ♡ 🌷</p>
+
+        </div>
+    </section>
+
+
+    <!-- Main surprise -->
+    <main id="mainContent" class="hidden">
+
+        <section class="section">
+            <div class="character"><img src="images/hyd2.avif"
+                class="welcome-character"
+                alt="hyd1">
+            </div>
+            <p class="small-heading">made with love and droopy eyes</p>
+            <h1>♡ HAPPY BIRTHDAY CINTA ♡</h1>
+            <p class="subtitle">
+                i hope u enjoy browsing as much as i enjoy making it
+            </p>
+        </section>
+
+        <!-- Personal letter -->
+        <section class="letter-section">
+    <div class="letter-card">
+        <div class="letter-decoration">💌 💌 💌 💌 💌</div>
+
+        <h2>another cringey letter for you</h2>
+
+        <p class="letter-intro">made with love, for my cinnamonbun.</p>
+
+        <p id="loveNote"></p>
+
+        <p class="letter-signature">insyaallah forever yours ♡</p>
+    </div>
+</section>
+
+<!-- Photo gallery -->
+        <section class="gallery-section">
+    <h2>💜my fav pigs of u💜</h2>
+    <p class="section-subtitle">24 pigs for 24 years oldie</p>
+
+    <div class="gallery">
+        <div class="polaroid">
+            <img src="images/aqdan.jpeg" alt="Our memory">
+            <p>where it all began...</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqsana.jpeg" alt="Our memory">
+            <p>our first time alone together...</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqdome.jpeg" alt="Our memory">
+            <p>our first proper date... 💗</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqmatcha.jpeg" alt="Our memory">
+            <p>my first soft lonch...♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqlollipop.jpeg" alt="Our memory">
+            <p>just a cute pic of 2 sweet treats 🌷</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqpsl.jpeg" alt="Our memory">
+            <p>my fav drink hugging pumpkin spice 💗</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/braces1.jpeg" alt="Our memory">
+            <p>just because i love your braces♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/braces2.jpeg" alt="Our memory">
+            <p>and more braces... 🌷</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/braces3.jpeg" alt="Our memory">
+            <p>AND MORE BRACES!!!!💗</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqrose1.jpeg" alt="Our memory">
+            <p>your fav 711 food... ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqrose2.jpeg" alt="Our memory">
+            <p>and more of it...🌷</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqbike.jpeg" alt="Our memory">
+            <p>"ayang can u help me take a pic. i wan send kak shikin"</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqdentist.jpeg" alt="Our memory">
+            <p>working overtime...♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqfav.jpeg" alt="Our memory">
+            <p>my fav picture of u...</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqicecream.jpeg" alt="Our memory">
+            <p>me having a pakcik skodeng + fan moment</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqicecream1.jpeg" alt="Our memory">
+            <p>my dessert and ice cream...</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqicecream2.jpeg" alt="Our memory">
+            <p>AND MORE ICE CREAM PLEASE</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqsmores.jpeg" alt="Our memory">
+            <p>my fav dessert and smores bingsuu</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqpetron2.jpeg" alt="Our memory">
+            <p>tangkap sachok jap...</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqpetron1.jpeg" alt="Our memory">
+            <p>devouring nasi lemak after devouring...</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqsleep.jpeg" alt="Our memory">
+            <p>tido pon cantik...</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqsatay.jpeg" alt="Our memory">
+            <p>the day your susuk gugur...still cantik</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqpizselfie.jpeg" alt="Our memory">
+            <p>catching u red-handed moment</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="images/aqtoast.jpeg" alt="Our memory">
+            <p>cutesy eating french toast...</p>
+        </div>
+
+        
+    </div>
+</section>
+
+        <!-- Ending -->
+        <section class="section ending">
+            <div class="character">
+                <img src="images/hyd3.avif"
+                class="welcome-character"
+                alt="hyd1">
+            </div>
+            <h1>♡sending you lots of love(LOL) ♡</h1>
+            <p>if all that wasnt enough,spam the button below</p>
+            <p class="decoration">🌷 💜 🌸 ♡ 🌸 💜 🌷</p>
+            <button class="main-button" onclick="makeHearts()">
+                ♡ spam this button ♡
+            </button>
+        </section>
+
+        <section class="final-surprise">
+    <div class="final-card">
+        <div class="final-hearts">♡ 💜 ♡</div>
+
+        <h2>p.s</h2>
+
+        <p>
+            this has to be the craziest thing i've done for anyone. over 1000 lines of codes.
+            hundreds and hundreds of hours customising. ofc with the help of Ms GPT.burning the midnight oil almost everyday while completing
+            other two school projects. i just need a good sleep right now and it sucks that 
+            i couldnt do it with u. i really just need a good tight and long hug and a kiss and im
+            ready to go actually.
+        </p>
+
+        <p>
+            man... i really love u aqilah
+        </p>
+
+        <h3>💗abang sayang awak, insyaallah selamanya💗</h3>
+
+        <div class="final-decoration">🌷 🌷 🌷 🌷 🌷 🌷 🌷</div>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Enlarged photo -->
+    <div id="photoModal" class="modal" onclick="closePhoto()">
+        <span class="close">&times;</span>
+        <img id="expandedPhoto" alt="Expanded memory">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
